@@ -32,4 +32,4 @@ Ensure you have Python 3.x installed on your system.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Rishav1002/Simple-Calculator.git](https://github.com/Rishav1002/Simple-Calculator.git)
+   git clone https://github.com/Rishav1002/Simple-Calculator.git
