@@ -11,9 +11,11 @@ A modern, visually appealing calculator application featuring a Glassmorphism us
 
 ## 📸 Screenshots
 
-> **Note:** Take a screenshot of your running calculator and upload it to the repository. Replace this text and the link below with your actual image path.
-> 
-> `![Calculator Screenshot](link_to_your_image_here.png)`
+<p align="center">
+  <img src="Calculator_UI.png" width="30%" alt="Default State" />
+  <img src="Calculator_Operation.png" width="30%" alt="Active Calculation" />
+  <img src="Calculator_History.png" width="30%" alt="History View" />
+</p>
 
 ## 🛠️ Built With
 
