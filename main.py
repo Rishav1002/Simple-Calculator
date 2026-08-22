@@ -58,7 +58,7 @@ def _safe_eval(expression: str) -> float:
 def main(page: ft.Page):
     
     # --- Window Configuration ---
-    page.title = "Glass Calc"
+    page.title = "Calculator"
     page.padding = 0 
     page.theme = ft.Theme(font_family="Consolas") 
 
